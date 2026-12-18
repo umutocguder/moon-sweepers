@@ -1,0 +1,10 @@
+# Hide internal repo files from the public site
+/.gitignore / 301
+/AGENTS.md / 301
+/CLAUDE.md / 301
+/README.md / 301
+/WORKLOG.md / 301
+/package.json / 301
+/tests/* / 301
+/.github/* / 301
+/scripts/* / 301
