@@ -4,7 +4,7 @@
   "description": "11Hopem Moon Sweepers - Lunar Dust Cleanup & Automation Simulator Game (Unity 3D Engine & macOS Standalone)",
   "type": "module",
   "main": "Assets/Scripts/Core/GameManager.cs",
-  "author": "11Hopem <umutocgdr@gmail.com>",
+  "author": "11Hopem",
   "license": "11Hopem-Proprietary",
   "scripts": {
     "test": "node --test tests/*.test.js",
